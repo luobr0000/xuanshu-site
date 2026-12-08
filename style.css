@@ -1,0 +1,83 @@
+:root {
+  --void: #08080a;
+  --charcoal: #111116;
+  --card: #1f1f28;
+  --line: #2e2e3a;
+  --paper: #ede4d2;
+  --gold: #c8a24a;
+  --mist: #8c8896;
+  --ash: #5c5966;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 500px at 10% -10%, rgba(200,162,74,.10), transparent 70%),
+    radial-gradient(700px 400px at 100% 110%, rgba(176,58,48,.08), transparent 70%),
+    var(--void);
+  color: var(--paper);
+  font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+
+header { margin-bottom: 40px; }
+
+.mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.seal {
+  width: 52px; height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(160deg, #1a1a22, #0b0b0e);
+  border: 1px solid rgba(200,162,74,.45);
+  display: grid; place-items: center;
+  font-size: 26px; color: var(--gold);
+  font-family: "Songti SC", "STSong", serif;
+}
+
+h1 { font-size: 26px; margin: 0 0 6px; font-weight: 600; letter-spacing: .01em; }
+h2 {
+  font-size: 17px; margin: 40px 0 14px; font-weight: 600; color: var(--paper);
+  display: flex; align-items: center; gap: 10px;
+}
+h2::before {
+  content: ""; width: 3px; height: 15px; border-radius: 2px;
+  background: var(--gold); display: inline-block;
+}
+h3 { font-size: 15px; margin: 22px 0 8px; color: var(--gold); font-weight: 600; }
+p, li { color: rgba(237,228,210,.80); margin: 0 0 12px; }
+ul { padding-left: 20px; }
+li { margin-bottom: 6px; }
+a { color: var(--gold); }
+small, .meta { color: var(--ash); font-size: 13px; }
+
+.card {
+  background: rgba(31,31,40,.72);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin: 18px 0;
+}
+
+table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 14px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--mist); font-weight: 500; font-size: 13px; }
+td { color: rgba(237,228,210,.78); }
+
+.lang { display: grid; gap: 28px; }
+.divider { height: 1px; background: var(--line); margin: 44px 0; border: 0; }
+
+footer { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--ash); font-size: 13px; }
+
+@media (prefers-color-scheme: light) {
+  /* 保持深色，与 App 一致 */
+}
