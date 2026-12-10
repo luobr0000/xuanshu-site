@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>节气万年历 · 支持页</title>
+<style>
+:root { --ink:#1c2b26; --soft:#5d6b63; --rule:#cfd8d2; --paper:#f4f7f4; --sheet:#ffffff; --jade:#2f5d4f; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 15px/1.75 -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 44px 22px 80px; }
+header { margin-bottom: 30px; }
+h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: 3px; font-weight: 600; }
+.meta { color: var(--soft); font-size: 13px; letter-spacing: 2px; }
+h2 { font-size: 17px; margin: 34px 0 12px; padding-left: 10px; border-left: 3px solid var(--jade); }
+h3 { font-size: 15px; margin: 20px 0 6px; }
+p { margin: 8px 0; }
+ul { padding-left: 20px; margin: 8px 0; }
+li { margin: 5px 0; }
+.card { background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; padding: 18px 20px; }
+footer { margin-top: 46px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--soft); font-size: 12px; }
+a { color: var(--jade); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>节气万年历</h1>
+    <div class="meta">农历 · 节气 · 干支 · 历法查询</div>
+  </header>
+
+  <div class="card">
+    <p style="margin:0">查公历、看农历、对节气、读干支。所有日期数据与天文计算都内置在本机，
+    飞行模式下一样能查。</p>
+  </div>
+
+  <h2>能查到什么</h2>
+  <ul>
+    <li><strong>今日</strong>：当天公历、农历日期、年/月/日干支，以及所处节气与下一个节气倒计时。</li>
+    <li><strong>月历</strong>：整月网格，每一格都标出农历日与节气；前后翻月份。</li>
+    <li><strong>节气</strong>：全年二十四节气一览，每个节气的精确时刻，精确到分钟。</li>
+  </ul>
+
+  <h2>数据怎么来的</h2>
+  <ul>
+    <li>节气时刻由 VSOP87 太阳黄经算法计算，覆盖 1900–2100 年。</li>
+    <li>农历来自内置数据表，覆盖 1901–2099 年，含闰月。</li>
+    <li>年干支以立春为界，月干支以十二节为界，日干支按子时换日。</li>
+  </ul>
+
+  <h2>常见问题</h2>
+
+  <h3>为什么某个年份查不到？</h3>
+  <p>农历支持 1901–2099 年，节气支持 1900–2100 年。超出范围时会显示为空，不会给出推算值。</p>
+
+  <h3>节气时刻和我看到的不一样？</h3>
+  <p>App 按设备本地时区显示。若时区设置与预期不符，可在「设置 → 通用 → 日期与时间」中确认。</p>
+
+  <h3>需要联网或登录吗？</h3>
+  <p>都不需要。App 不含任何网络请求，也没有账号体系。</p>
+
+  <h3>这算黄历吗？</h3>
+  <p>不是。本 App 只做历法查询，不提供宜忌、吉时、运程等内容，也不对任何事项作吉凶判断。</p>
+
+  <h2>联系方式</h2>
+  <p>使用中遇到问题或有改进建议，欢迎邮件反馈：<a href="mailto:chekter@163.com">chekter@163.com</a></p>
+
+  <footer>
+    本应用以中国传统历法为研究对象，提供日期查询与天文推算。<br>
+    隐私政策：<a href="../privacy.html">查看</a>　·　<a href="../index.html">返回站点首页</a>
+  </footer>
+
+</div>
+</body>
+</html>
