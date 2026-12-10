@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二十四山罗盘 · 支持页</title>
+<style>
+:root { --ink:#16161c; --soft:#6a6a78; --rule:#2e2e3a; --paper:#101014; --sheet:#1a1a22; --gold:#c8a24a; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: #e6e2d8;
+  font: 15px/1.75 -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 44px 22px 80px; }
+header { margin-bottom: 30px; }
+h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: 3px; font-weight: 600; color: #f0e9d8; }
+.meta { color: var(--soft); font-size: 13px; letter-spacing: 2px; }
+h2 { font-size: 17px; margin: 34px 0 12px; padding-left: 10px; border-left: 3px solid var(--gold); color: #f0e9d8; }
+h3 { font-size: 15px; margin: 20px 0 6px; color: #f0e9d8; }
+p { margin: 8px 0; }
+ul { padding-left: 20px; margin: 8px 0; }
+li { margin: 5px 0; }
+.card { background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; padding: 18px 20px; }
+footer { margin-top: 46px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--soft); font-size: 12px; }
+a { color: var(--gold); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>二十四山罗盘</h1>
+    <div class="meta">方位测量 · 二十四山刻度 · 坐向记录</div>
+  </header>
+
+  <div class="card">
+    <p style="margin:0">对着房间转一圈，实时读出方位角与所在山，一键把当前坐向存下来。
+    只有测量与记录，不含任何吉凶判断。</p>
+  </div>
+
+  <h2>三个功能</h2>
+  <ul>
+    <li><strong>罗盘</strong>：实时航向，二十四山刻度盘，同时显示方位角、坐山、向山与磁力计精度。</li>
+    <li><strong>二十四山</strong>：完整列表，每山 15°，自正北「子」起顺时针排列；点任一山可看精确角度范围与所属八卦。</li>
+    <li><strong>记录</strong>：一键保存当前坐向，列表查阅，可单条删除或整体清空。</li>
+  </ul>
+
+  <h2>常见问题</h2>
+
+  <h3>罗盘指针不动？</h3>
+  <ul>
+    <li>模拟器没有磁力计，App 会自动进入演示模式，可左右拖动表盘预览。</li>
+    <li>真机上需允许「使用 App 期间访问位置」权限后才能读取罗盘朝向。</li>
+    <li>若已授权仍无读数，试着把手机画「8」字校准一次磁力计。</li>
+  </ul>
+
+  <h3>读数一直在跳？</h3>
+  <p>磁力计容易受金属和电流干扰。靠近手机壳（尤其是带磁吸的）、金属家具、音箱、充电器时会漂移。
+  换个位置再测，或在读数稳定时再保存。</p>
+
+  <h3>为什么要定位权限？</h3>
+  <p>iOS 读取罗盘航向需要定位服务框架。本 App 只用来指北，
+  <strong>不获取、不存储、不上传任何位置坐标</strong>。</p>
+
+  <h3>记录的坐向会上传吗？</h3>
+  <p>不会。记录只保存在本机，App 无网络请求，卸载即清除。</p>
+
+  <h3>能测吉凶方位吗？</h3>
+  <p>不能，也不打算做。本 App 只呈现方位本身。</p>
+
+  <h2>联系方式</h2>
+  <p>遇到问题或有建议，欢迎邮件反馈：<a href="mailto:chekter@163.com">chekter@163.com</a></p>
+
+  <footer>
+    本应用为方位测量工具，不提供任何吉凶判断。<br>
+    隐私政策：<a href="../privacy.html">查看</a>　·　<a href="../index.html">返回站点首页</a>
+  </footer>
+
+</div>
+</body>
+</html>
